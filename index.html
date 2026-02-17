@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestra Historia ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Pantalla inicial -->
+    <div class="intro">
+        <h1>Tengo algo muy importante que decirte...</h1>
+        <button onclick="startLove()">Comenzar ❤️</button>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="love-content hidden">
+
+        <!-- Música -->
+        <audio id="music" src="cancion.mp3"></audio>
+
+        <!-- Historia interactiva -->
+        <div class="story-container">
+            <img id="story-image" src="foto1.jpeg">
+            <p id="story-text"></p>
+            <button onclick="nextScene()">Siguiente ❤️</button>
+        </div>
+
+        <!-- Corazones (si los estás usando en tu CSS) -->
+        <div class="hearts"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

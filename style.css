@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: black;
+    color: white;
+    text-align: center;
+   overflow-x: hidden;
+overflow-y: auto;
+
+}
+
+/* Fondo estrellas */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    animation: moveStars 60s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveStars {
+    from { background-position: 0 0; }
+    to { background-position: 0 1000px; }
+}
+
+.hidden {
+    display: none;
+}
+
+.intro {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+}
+
+.fade-in {
+    animation: fadeIn 4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+button {
+    padding: 15px 30px;
+    background: #ff4da6;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff1a8c;
+}
+
+.slideshow {
+    position: relative;
+    width: 350px;
+    margin: 40px auto;
+}
+
+.slide {
+    width: 100%;
+    border-radius: 20px;
+    position: absolute;
+    opacity: 0;
+    animation: slideshow 18s infinite, zoomEffect 18s infinite;
+    z-index: 1;
+}
+
+@keyframes zoomEffect {
+    0% { transform: scale(1); }
+    30% { transform: scale(1.1); }
+    40% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.message {
+    position: relative;
+    margin-top: 420px;
+    font-size: 22px;
+    padding: 20px;
+    z-index: 10;
+}
+
+/* Corazones flotando */
+.hearts span {
+    position: fixed;
+    bottom: -50px;
+    font-size: 24px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+.story-container {
+    margin-top: 80px;
+}
+
+#story-image {
+    width: 350px;
+    border-radius: 20px;
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+#story-text {
+    font-size: 22px;
+    margin: 20px;
+}
+
+.story-container button {
+    margin-top: 20px;
+}
+.story-container {
+    margin-top: 80px;
+    text-align: center;
+}
+
+#story-image {
+    width: 350px;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+#story-text {
+    font-size: 22px;
+    margin: 20px;
+}
+
+.story-container {
+    margin-top: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+#story-image {
+    width: 280px;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+#story-text {
+    font-size: 20px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.story-container {
+    margin-top: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+#story-image {
+    width: 280px;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+#story-text {
+    font-size: 20px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.story-container button {
+    padding: 12px 25px;
+    font-size: 18px;
+    margin-top: 10px;
+    cursor: pointer;
+}
